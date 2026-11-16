@@ -27,6 +27,7 @@ payload:
   - '+.capitalonebank.com'
   - '+.capitalone360.com'
   - '+.iqair.com'
+  - '+.m-team.cc'
   - '+.airvisual.net'
   - '+.airvisual.com'
   - '+.airvisual.io'
