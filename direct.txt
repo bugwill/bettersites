@@ -31,3 +31,4 @@ payload:
   - '+.airvisual.net'
   - '+.airvisual.com'
   - '+.airvisual.io'
+  - '+.auth.com'
