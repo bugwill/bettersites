@@ -32,3 +32,4 @@ payload:
   - '+.airvisual.com'
   - '+.airvisual.io'
   - '+.auth.com'
+  - '+.ua5v.com'
