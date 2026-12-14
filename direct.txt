@@ -36,7 +36,6 @@ payload:
   - '+.app-site-association.cdn-apple.com'
   - '+.app-site-association.networking.apple'
   - '+.cable.auth.com'
-  - '+.m-team.cc'
 
 
 
