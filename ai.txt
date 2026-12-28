@@ -9,6 +9,4 @@ payload:
   - '+.oaistatic.com'
   - '+.cloudapp.azure.com'
   - '+.browser-intake-datadoghq.com'
-
-
-
+  - '+.akamai.net'
